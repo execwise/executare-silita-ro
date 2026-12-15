@@ -1,0 +1,13 @@
+{
+  "title": "Executarea silită în România: ghid deschis și date (glosar, termene, grila onorariului, cote TVA)",
+  "upload_type": "dataset",
+  "description": "Ghid deschis și date structurate (JSON/CSV) despre executarea silită din România, pe baza Codului de procedură civilă și a Legii nr. 188/2000: glosar, termene procedurale, grila onorariului executorului judecătoresc și cotele TVA, fiecare intrare cu temeiul legal și data verificării. Publicat de ExecWise (https://execwise.ro).",
+  "creators": [{"name": "ExecWise"}],
+  "license": "cc-by-4.0",
+  "language": "ron",
+  "keywords": ["executare silită", "executor judecătoresc", "Codul de procedură civilă", "Legea 188/2000", "onorariu executor", "perimare", "Romania", "civil enforcement", "bailiff", "open data"],
+  "related_identifiers": [
+    {"identifier": "https://execwise.ro", "relation": "isDocumentedBy", "scheme": "url"},
+    {"identifier": "https://execwise.github.io/", "relation": "isSupplementedBy", "scheme": "url"}
+  ]
+}
