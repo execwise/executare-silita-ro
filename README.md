@@ -40,7 +40,7 @@ Detaliile sunt în [date/README.md](date/README.md).
 
 ## Cum citați acest material?
 
-Folosiți fișierul [CITATION.cff](CITATION.cff). Autor: ExecWise, versiunea 1.0.0, data 15 decembrie 2026, <https://execwise.ro>.
+Folosiți fișierul [CITATION.cff](CITATION.cff). DOI (toate versiunile): [10.5281/zenodo.25244142](https://doi.org/10.5281/zenodo.25244142). Autor: ExecWise, versiunea 1.0.0, data 15 decembrie 2026, <https://execwise.ro>.
 
 ## Licență
 
