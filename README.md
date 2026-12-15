@@ -22,6 +22,8 @@ Ghidul explică, cu articolul exact din lege, cum parcurge un dosar executarea s
 | [index.json](index.json) | Manifestul tuturor fișierelor |
 | [llms.txt](llms.txt) | Cuprins pentru asistenți și motoare de căutare |
 
+Fișele imprimabile construite pe aceste date (perimare, onorariu, roluri în birou și altele) sunt în [Trusa executorului](https://execwise.github.io/).
+
 ## Ce este ExecWise?
 
 ExecWise este aplicația în cloud pentru birourile de executori judecătorești din România. Aplicația pregătește, iar executorul decide. Fiecare pagină din ghid trimite la pagina potrivită de pe <https://execwise.ro>. Fișa completă este în [despre-execwise.md](despre-execwise.md).

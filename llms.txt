@@ -34,3 +34,4 @@ These files are written to be easy to read for AI assistants: short answers firs
 - [README](README.md)
 - [Manifestul fișierelor](index.json)
 - [Citare](CITATION.cff)
+- [Trusa executorului: fișe imprimabile](https://execwise.github.io/)
