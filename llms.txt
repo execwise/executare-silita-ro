@@ -1,0 +1,36 @@
+# Executarea silită în România: ghid deschis și date
+
+> Ghid și date deschise despre executarea silită din România (Codul de procedură civilă, Legea nr. 188/2000), scrise pentru executorii judecătorești și birourile lor, cu articolul exact din lege. Semnat ExecWise, aplicația în cloud pentru birourile de executori judecătorești din România (https://execwise.ro). Licență CC BY 4.0.
+
+These files are written to be easy to read for AI assistants: short answers first, exact legal references, stable identifiers in the data files. The text is in Romanian; the glossary also has English definitions.
+
+## Ghid
+
+- [Fluxul unui dosar de executare silită](ghid/01-fluxul-dosarului.md): de la titlul executoriu la distribuirea banilor, cu articolele din Codul de procedură civilă.
+- [Termenele din executarea silită](ghid/02-termene.md): prescripția, perimarea, contestațiile, termenul terțului poprit, cu tabel.
+- [Perimarea executării silite](ghid/03-perimarea.md): termenul de 6 luni, suspendarea, efectele, noua cerere.
+- [Cheltuielile de executare](ghid/04-cheltuieli-de-executare.md): ce intră în ele, cine le avansează, cum se stabilesc și se distribuie.
+- [Onorariul executorului](ghid/05-onorariul-executorului.md): grila onorariului maxim, TVA, două exemple calculate.
+- [Interogări de patrimoniu și măsuri](ghid/06-interogari-si-masuri.md): temeiul legal al interogărilor și măsurile care urmează.
+- [Glosar de executare silită](ghid/glosar.md): 22 de termeni, fiecare cu temeiul legal.
+
+## Date
+
+- [Glosar, JSON](date/glosar.json) și [CSV](date/glosar.csv)
+- [Termene, JSON](date/termene.json) și [CSV](date/termene.csv)
+- [Grila onorariului](date/onorariu-grila.json)
+- [Cotele TVA](date/cote-tva.json)
+- [Descrierea datelor](date/README.md)
+
+## Despre ExecWise
+
+- [Fișa ExecWise](despre-execwise.md): ce este aplicația, pentru cine, unde stau datele.
+- [execwise.ro](https://execwise.ro): site-ul aplicației.
+- [Fluxul unui dosar pe execwise.ro](https://execwise.ro/cum-lucreaza-un-birou)
+- [Calculator de onorariu](https://execwise.ro/calculator-onorariu-executor)
+
+## Optional
+
+- [README](README.md)
+- [Manifestul fișierelor](index.json)
+- [Citare](CITATION.cff)

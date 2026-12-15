@@ -1,0 +1,37 @@
+{
+  "id": "cote-tva-onorariu-executor",
+  "titlu": "Cotele TVA aplicate onorariului executorului, pe perioade",
+  "descriere": "Cota TVA se alege după data calculului. Executorul neplătitor de TVA aplică cota 0%.",
+  "perioade": [
+    {
+      "de_la": null,
+      "pana_la": "2015-12-31",
+      "cota_procentuala": 24,
+      "observatii": "Data de început a perioadei nu apare în sursele repo-ului."
+    },
+    {
+      "de_la": "2016-01-01",
+      "pana_la": "2016-12-31",
+      "cota_procentuala": 20,
+      "observatii": ""
+    },
+    {
+      "de_la": "2017-01-01",
+      "pana_la": "2025-07-31",
+      "cota_procentuala": 19,
+      "observatii": ""
+    },
+    {
+      "de_la": "2025-08-01",
+      "pana_la": null,
+      "cota_procentuala": 21,
+      "observatii": "Cota în vigoare la data de 15 decembrie 2026."
+    }
+  ],
+  "neplatitor_tva": {
+    "cota_procentuala": 0
+  },
+  "rotunjire": "Total = onorariu net × (1 + cota), cu tăierea la ban în jos; TVA = total − onorariu net.",
+  "sursa_url": "https://execwise.ro/calculator-onorariu-executor",
+  "verificat_la": "2026-12-15"
+}

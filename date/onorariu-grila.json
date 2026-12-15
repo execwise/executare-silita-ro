@@ -1,0 +1,83 @@
+{
+  "id": "onorariu-maxim-creante-banesti",
+  "titlu": "Grila onorariului maxim al executorului judecătoresc pentru creanțe bănești",
+  "descriere": "Onorariul maxim, fără TVA, în funcție de valoarea creanței C, exprimată în lei. Grila dă maximul legal; executorul are libertatea să stabilească un onorariu mai mic.",
+  "temei": [
+    "art. 39 alin. (1) lit. a)–d) din Legea nr. 188/2000 privind executorii judecătorești",
+    "Ordinul ministrului justiției nr. 2550/C/2006"
+  ],
+  "moneda": "RON",
+  "variabila": "C = valoarea creanței bănești, în lei",
+  "transe": [
+    {
+      "id": "pana-la-50000",
+      "creanta_de_la_exclusiv": 0,
+      "creanta_pana_la_inclusiv": 50000,
+      "onorariu_fix": 0,
+      "cota_procentuala": 10,
+      "cota_se_aplica_la": "C",
+      "formula": "onorariu = 10% × C",
+      "formula_cod": "0.10 * C"
+    },
+    {
+      "id": "50000-80000",
+      "creanta_de_la_exclusiv": 50000,
+      "creanta_pana_la_inclusiv": 80000,
+      "onorariu_fix": 5000,
+      "cota_procentuala": 3,
+      "cota_se_aplica_la": "C - 50000",
+      "formula": "onorariu = 5.000 + 3% × (C − 50.000)",
+      "formula_cod": "5000 + 0.03 * (C - 50000)"
+    },
+    {
+      "id": "80000-100000",
+      "creanta_de_la_exclusiv": 80000,
+      "creanta_pana_la_inclusiv": 100000,
+      "onorariu_fix": 5900,
+      "cota_procentuala": 2,
+      "cota_se_aplica_la": "C - 80000",
+      "formula": "onorariu = 5.900 + 2% × (C − 80.000)",
+      "formula_cod": "5900 + 0.02 * (C - 80000)"
+    },
+    {
+      "id": "peste-100000",
+      "creanta_de_la_exclusiv": 100000,
+      "creanta_pana_la_inclusiv": null,
+      "onorariu_fix": 6300,
+      "cota_procentuala": 1,
+      "cota_se_aplica_la": "C - 100000",
+      "formula": "onorariu = 6.300 + 1% × (C − 100.000)",
+      "formula_cod": "6300 + 0.01 * (C - 100000)"
+    }
+  ],
+  "reguli": [
+    "Maximul legal este onorariul net din grilă, fără TVA (Decizia ICCJ nr. 6/2022, recurs în interesul legii, M. Of. nr. 337 din 6 aprilie 2022).",
+    "TVA se calculează după cota în vigoare la data calculului; cotele sunt în fișierul cote-tva.json.",
+    "Total cu TVA = onorariu net × (1 + cota TVA), cu tăierea la ban în jos; TVA = total − onorariu net.",
+    "Executorul neplătitor de TVA aplică cota 0%."
+  ],
+  "exemple": [
+    {
+      "creanta": 60000,
+      "data_calcul": "2026-12-15",
+      "platitor_tva": true,
+      "onorariu_net": 5300,
+      "cota_tva": 21,
+      "tva": 1113,
+      "total": 6413,
+      "detaliu": "5.000 + 3% × 10.000 = 5.300; TVA 21% = 1.113; total 6.413"
+    },
+    {
+      "creanta": 120000,
+      "data_calcul": "2024-03-15",
+      "platitor_tva": true,
+      "onorariu_net": 6500,
+      "cota_tva": 19,
+      "tva": 1235,
+      "total": 7735,
+      "detaliu": "6.300 + 1% × 20.000 = 6.500; TVA 19% = 1.235; total 7.735"
+    }
+  ],
+  "sursa_url": "https://execwise.ro/calculator-onorariu-executor",
+  "verificat_la": "2026-12-15"
+}

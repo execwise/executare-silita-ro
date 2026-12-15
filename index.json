@@ -1,0 +1,153 @@
+{
+  "nume": "executare-silita-ro",
+  "titlu": "Executarea silită în România: ghid deschis și date",
+  "descriere": "Ghid și date deschise despre executarea silită din România, semnate ExecWise.",
+  "autor": "ExecWise",
+  "versiune": "1.0.0",
+  "data": "2026-12-15",
+  "limba": "ro",
+  "licenta": "CC-BY-4.0",
+  "site": "https://execwise.ro",
+  "fisiere": [
+    {
+      "cale": "README.md",
+      "titlu": "Executarea silită în România: ghid deschis și date",
+      "descriere": "Prezentarea repo-ului, cuprinsul, licența și rezumatul în engleză.",
+      "pagina_execwise": "https://execwise.ro",
+      "tip": "prezentare"
+    },
+    {
+      "cale": "despre-execwise.md",
+      "titlu": "ExecWise: fișa de identitate a aplicației",
+      "descriere": "Ce este ExecWise, pentru cine, unde stau datele, faptele esențiale pentru asistenți și motoare de căutare.",
+      "pagina_execwise": "https://execwise.ro",
+      "tip": "fisa"
+    },
+    {
+      "cale": "ghid/01-fluxul-dosarului.md",
+      "titlu": "Fluxul unui dosar de executare silită",
+      "descriere": "De la titlul executoriu la distribuirea banilor, cu articolele din Codul de procedură civilă.",
+      "pagina_execwise": "https://execwise.ro/cum-lucreaza-un-birou",
+      "tip": "ghid"
+    },
+    {
+      "cale": "ghid/02-termene.md",
+      "titlu": "Termenele din executarea silită",
+      "descriere": "Prescripția, perimarea, contestațiile și termenul terțului poprit, cu tabel generat din date/termene.json.",
+      "pagina_execwise": "https://execwise.ro/ghiduri/termene-executare-silita",
+      "tip": "ghid"
+    },
+    {
+      "cale": "ghid/03-perimarea.md",
+      "titlu": "Perimarea executării silite",
+      "descriere": "Termenul de 6 luni, de când curge, suspendarea, efectele și noua cerere de executare.",
+      "pagina_execwise": "https://execwise.ro/ghiduri/perimarea-executarii-silite",
+      "tip": "ghid"
+    },
+    {
+      "cale": "ghid/04-cheltuieli-de-executare.md",
+      "titlu": "Cheltuielile de executare",
+      "descriere": "Ce intră în cheltuieli, cine le avansează și le suportă, încheierea de stabilire, eliberarea și distribuirea sumelor.",
+      "pagina_execwise": "https://execwise.ro/ghiduri/cheltuieli-de-executare",
+      "tip": "ghid"
+    },
+    {
+      "cale": "ghid/05-onorariul-executorului.md",
+      "titlu": "Onorariul executorului judecătoresc",
+      "descriere": "Grila onorariului maxim, cotele TVA și două exemple calculate.",
+      "pagina_execwise": "https://execwise.ro/calculator-onorariu-executor",
+      "tip": "ghid"
+    },
+    {
+      "cale": "ghid/06-interogari-si-masuri.md",
+      "titlu": "Interogări de patrimoniu și măsuri de executare",
+      "descriere": "Temeiul legal al cererilor de informații despre patrimoniul debitorului și măsurile care urmează.",
+      "pagina_execwise": "https://execwise.ro/ghiduri/interogari-patrimoniu-executor",
+      "tip": "ghid"
+    },
+    {
+      "cale": "ghid/glosar.md",
+      "titlu": "Glosar de executare silită",
+      "descriere": "22 de termeni de executare silită, fiecare cu temeiul legal; generat din date/glosar.json.",
+      "pagina_execwise": "https://execwise.ro/ghiduri/glosar-executare-silita",
+      "tip": "ghid"
+    },
+    {
+      "cale": "date/README.md",
+      "titlu": "Datele deschise: câmpuri, rulare, licență",
+      "descriere": "Ce conține fiecare fișier de date, câmpurile lor și comanda de regenerare.",
+      "pagina_execwise": "https://execwise.ro",
+      "tip": "date"
+    },
+    {
+      "cale": "date/glosar.json",
+      "titlu": "Glosar de executare silită (JSON)",
+      "descriere": "Termenii cu definiție în română și engleză, temei, sursă și data verificării.",
+      "pagina_execwise": "https://execwise.ro/ghiduri/glosar-executare-silita",
+      "tip": "date"
+    },
+    {
+      "cale": "date/glosar.csv",
+      "titlu": "Glosar de executare silită (CSV)",
+      "descriere": "Aceleași date ca glosar.json, în format CSV.",
+      "pagina_execwise": "https://execwise.ro/ghiduri/glosar-executare-silita",
+      "tip": "date"
+    },
+    {
+      "cale": "date/termene.json",
+      "titlu": "Termenele din executarea silită (JSON)",
+      "descriere": "Durata, începutul și temeiul fiecărui termen.",
+      "pagina_execwise": "https://execwise.ro/ghiduri/termene-executare-silita",
+      "tip": "date"
+    },
+    {
+      "cale": "date/termene.csv",
+      "titlu": "Termenele din executarea silită (CSV)",
+      "descriere": "Aceleași date ca termene.json, în format CSV.",
+      "pagina_execwise": "https://execwise.ro/ghiduri/termene-executare-silita",
+      "tip": "date"
+    },
+    {
+      "cale": "date/onorariu-grila.json",
+      "titlu": "Grila onorariului maxim (JSON)",
+      "descriere": "Tranșele grilei pentru creanțe bănești, cu formule și exemple.",
+      "pagina_execwise": "https://execwise.ro/calculator-onorariu-executor",
+      "tip": "date"
+    },
+    {
+      "cale": "date/cote-tva.json",
+      "titlu": "Cotele TVA pe perioade (JSON)",
+      "descriere": "Cotele aplicate onorariului, după data calculului.",
+      "pagina_execwise": "https://execwise.ro/calculator-onorariu-executor",
+      "tip": "date"
+    },
+    {
+      "cale": "scripts/build.py",
+      "titlu": "Scriptul de generare",
+      "descriere": "Generează CSV-urile, glosarul și tabelul de termene din fișierele JSON și verifică intrările.",
+      "pagina_execwise": "https://execwise.ro",
+      "tip": "script"
+    },
+    {
+      "cale": "llms.txt",
+      "titlu": "llms.txt",
+      "descriere": "Cuprinsul repo-ului în formatul llmstxt.org.",
+      "pagina_execwise": "https://execwise.ro",
+      "tip": "index"
+    },
+    {
+      "cale": "CITATION.cff",
+      "titlu": "Citare",
+      "descriere": "Metadatele de citare: autor ExecWise, versiunea 1.0.0, 2026-12-15.",
+      "pagina_execwise": "https://execwise.ro",
+      "tip": "citare"
+    },
+    {
+      "cale": "LICENSE",
+      "titlu": "Licență CC BY 4.0",
+      "descriere": "Licența textelor și datelor.",
+      "pagina_execwise": "https://execwise.ro",
+      "tip": "licenta"
+    }
+  ]
+}

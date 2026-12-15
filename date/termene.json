@@ -1,0 +1,162 @@
+[
+  {
+    "id": "prescriptia-dreptului-de-a-obtine-executarea-silita",
+    "termen": "Prescripția dreptului de a obține executarea silită",
+    "durata": "3 ani (10 ani la titlurile emise în materia drepturilor reale)",
+    "de_cand_curge": "De la data nașterii dreptului de a obține executarea silită. La hotărârile judecătorești și arbitrale, de la rămânerea lor definitivă.",
+    "temei": "art. 706 alin. (1) și (2) din Codul de procedură civilă",
+    "observatii": "Prescripția nu operează de plin drept, ci numai la cererea persoanei interesate (art. 707 alin. (1)). La împlinire, dreptul se stinge, iar titlul executoriu își pierde puterea executorie (art. 707 alin. (2)). Cauzele de întrerupere sunt în art. 709, cele de suspendare în art. 708.",
+    "sursa_url": "https://execwise.ro/ghiduri/termene-executare-silita",
+    "verificat_la": "2026-12-15"
+  },
+  {
+    "id": "perimarea-executarii-silite",
+    "termen": "Perimarea executării silite",
+    "durata": "6 luni",
+    "de_cand_curge": "De la solicitarea scrisă a executorului către creditor. După o suspendare, de la încetarea ei.",
+    "temei": "art. 697 alin. (1) și (2) din Codul de procedură civilă",
+    "observatii": "Suspendarea cerută de creditor nu oprește curgerea termenului (art. 697 alin. (2)). Perimarea se constată de instanța de executare (art. 698 alin. (1)).",
+    "sursa_url": "https://execwise.ro/ghiduri/perimarea-executarii-silite",
+    "verificat_la": "2026-12-15"
+  },
+  {
+    "id": "noua-cerere-de-executare-dupa-perimare",
+    "termen": "Noua cerere de executare după perimare",
+    "durata": "În interiorul termenului de prescripție",
+    "de_cand_curge": "Se face în interiorul termenului de prescripție a dreptului de a obține executarea silită.",
+    "temei": "art. 699 alin. (1) din Codul de procedură civilă",
+    "observatii": "Cererea se supune în mod corespunzător art. 665 și 666. După încuviințare, executorul comunică debitorului încheierea instanței și o nouă somație, fără titlul care se execută (art. 699 alin. (2)).",
+    "sursa_url": "https://execwise.ro/ghiduri/termene-executare-silita",
+    "verificat_la": "2026-12-15"
+  },
+  {
+    "id": "reluarea-executarii-dupa-incetare",
+    "termen": "Reluarea executării după încetare",
+    "durata": "În interiorul termenului de prescripție",
+    "de_cand_curge": "Se cere în interiorul termenului de prescripție, după încetarea executării pentru lipsa bunurilor urmăribile sau pentru imposibilitatea valorificării lor.",
+    "temei": "art. 705 alin. (1), cu art. 703 alin. (1) pct. 2 din Codul de procedură civilă",
+    "observatii": "Cererea de reluare a executării întrerupe prescripția (art. 709 alin. (1)).",
+    "sursa_url": "https://execwise.ro/ghiduri/termene-executare-silita",
+    "verificat_la": "2026-12-15"
+  },
+  {
+    "id": "contestatia-la-executare-propriu-zisa",
+    "termen": "Contestația la executare propriu-zisă",
+    "durata": "15 zile",
+    "de_cand_curge": "De la data la care contestatorul a luat cunoștință de actul de executare. Pentru debitor, la contestarea executării înseși, de la primirea încheierii de încuviințare sau a somației.",
+    "temei": "art. 715 alin. (1) pct. 1 și 3 din Codul de procedură civilă",
+    "observatii": "Data comunicării somației contează în dosar, pentru că de ea depinde, după caz, începutul termenului de contestație.",
+    "sursa_url": "https://execwise.ro/ghiduri/termene-executare-silita",
+    "verificat_la": "2026-12-15"
+  },
+  {
+    "id": "contestatia-la-poprire",
+    "termen": "Contestația la poprire",
+    "durata": "15 zile",
+    "de_cand_curge": "De la primirea comunicării sau a înștiințării privind înființarea popririi. La veniturile periodice, pentru debitor, cel mai târziu de la prima reținere.",
+    "temei": "art. 715 alin. (1) pct. 2 din Codul de procedură civilă",
+    "observatii": "",
+    "sursa_url": "https://execwise.ro/ghiduri/termene-executare-silita",
+    "verificat_la": "2026-12-15"
+  },
+  {
+    "id": "contestatia-impotriva-incheierilor-executorului",
+    "termen": "Contestația împotriva încheierilor executorului care nu sunt definitive",
+    "durata": "15 zile",
+    "de_cand_curge": "De la comunicare.",
+    "temei": "art. 715 alin. (2) din Codul de procedură civilă",
+    "observatii": "",
+    "sursa_url": "https://execwise.ro/ghiduri/termene-executare-silita",
+    "verificat_la": "2026-12-15"
+  },
+  {
+    "id": "contestatia-tertului-cu-drept-real",
+    "termen": "Contestația unui terț care pretinde un drept real asupra bunului urmărit",
+    "durata": "Cel mult 15 zile",
+    "de_cand_curge": "De la efectuarea vânzării sau de la predarea silită a bunului.",
+    "temei": "art. 715 alin. (4) din Codul de procedură civilă",
+    "observatii": "",
+    "sursa_url": "https://execwise.ro/ghiduri/termene-executare-silita",
+    "verificat_la": "2026-12-15"
+  },
+  {
+    "id": "contestatia-privind-lamurirea-titlului",
+    "termen": "Contestația privind lămurirea înțelesului, întinderii sau aplicării titlului executoriu",
+    "durata": "Fără termen propriu",
+    "de_cand_curge": "Se face oricând în interiorul termenului de prescripție.",
+    "temei": "art. 715 alin. (3) din Codul de procedură civilă",
+    "observatii": "Termenele procedurale se calculează după regulile art. 181–183 din Codul de procedură civilă.",
+    "sursa_url": "https://execwise.ro/ghiduri/termene-executare-silita",
+    "verificat_la": "2026-12-15"
+  },
+  {
+    "id": "obligatiile-tertului-poprit",
+    "termen": "Obligațiile terțului poprit",
+    "durata": "5 zile",
+    "de_cand_curge": "De la comunicarea popririi. La sumele datorate în viitor, de la scadența lor.",
+    "temei": "art. 787 alin. (1) din Codul de procedură civilă",
+    "observatii": "Terțul consemnează suma sau indisponibilizează bunurile și trimite dovada executorului. Dacă nu își îndeplinește obligațiile, validarea popririi se cere în cel mult o lună (art. 790 alin. (1)).",
+    "sursa_url": "https://execwise.ro/ghiduri/masuri-de-executare-propuse",
+    "verificat_la": "2026-12-15"
+  },
+  {
+    "id": "cererea-de-validare-a-popririi",
+    "termen": "Cererea de validare a popririi",
+    "durata": "Cel mult o lună",
+    "de_cand_curge": "De la data la care terțul poprit trebuia să consemneze sau să plătească.",
+    "temei": "art. 790 alin. (1) din Codul de procedură civilă",
+    "observatii": "O cer creditorul urmăritor, debitorul sau executorul, la instanța de executare.",
+    "sursa_url": "https://execwise.ro/ghiduri/masuri-de-executare-propuse",
+    "verificat_la": "2026-12-15"
+  },
+  {
+    "id": "solicitarea-incuviintarii-executarii",
+    "termen": "Solicitarea încuviințării executării silite",
+    "durata": "Cel mult 3 zile",
+    "de_cand_curge": "De la înregistrarea cererii de executare.",
+    "temei": "art. 666 alin. (1) din Codul de procedură civilă",
+    "observatii": "Executorul solicită încuviințarea instanței de executare, care o soluționează în camera de consiliu, fără citarea părților (art. 666 alin. (2)).",
+    "sursa_url": "https://execwise.ro/ghiduri/glosar-executare-silita",
+    "verificat_la": "2026-12-15"
+  },
+  {
+    "id": "plata-voluntara-in-urmarirea-imobiliara",
+    "termen": "Plata debitorului înaintea începerii vânzării imobilului",
+    "durata": "15 zile",
+    "de_cand_curge": "De la comunicarea încheierii de încuviințare a executării.",
+    "temei": "art. 835 alin. (1) din Codul de procedură civilă",
+    "observatii": "Dacă debitorul nu plătește în acest termen, executorul începe procedura de vânzare.",
+    "sursa_url": "https://execwise.ro/ghiduri/glosar-executare-silita",
+    "verificat_la": "2026-12-15"
+  },
+  {
+    "id": "depunerea-titlurilor-de-creanta-la-distribuire",
+    "termen": "Depunerea titlurilor de creanță la distribuire",
+    "durata": "10 zile",
+    "de_cand_curge": "Termen fixat de executor, de urgență, când suma provine din vânzarea bunurilor.",
+    "temei": "art. 869 alin. (2) din Codul de procedură civilă",
+    "observatii": "",
+    "sursa_url": "https://execwise.ro/ghiduri/cheltuieli-de-executare",
+    "verificat_la": "2026-12-15"
+  },
+  {
+    "id": "proiectul-de-distribuire",
+    "termen": "Întocmirea proiectului de distribuire",
+    "durata": "5 zile",
+    "de_cand_curge": "De la expirarea termenului de depunere a titlurilor de creanță.",
+    "temei": "art. 874 alin. (1) din Codul de procedură civilă",
+    "observatii": "",
+    "sursa_url": "https://execwise.ro/ghiduri/cheltuieli-de-executare",
+    "verificat_la": "2026-12-15"
+  },
+  {
+    "id": "obiectiuni-la-proiectul-de-distribuire",
+    "termen": "Obiecțiunile la proiectul de distribuire",
+    "durata": "5 zile",
+    "de_cand_curge": "De la comunicarea proiectului către debitor și creditori.",
+    "temei": "art. 875 alin. (2) și (3) din Codul de procedură civilă",
+    "observatii": "Fără obiecțiuni, proiectul devine definitiv. Plata se dispune prin încheiere executorie, dată fără citarea părților (art. 879).",
+    "sursa_url": "https://execwise.ro/ghiduri/cheltuieli-de-executare",
+    "verificat_la": "2026-12-15"
+  }
+]

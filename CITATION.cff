@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Dacă folosiți acest material, citați-l cu aceste date."
+title: "Executarea silită în România: ghid deschis și date"
+version: 1.0.0
+date-released: 2026-12-15
+url: "https://execwise.ro"
+authors:
+  - name: "ExecWise"
+abstract: "Ghid și date deschise despre executarea silită din România (Codul de procedură civilă, Legea nr. 188/2000), pentru executorii judecătorești și birourile lor."
+license: CC-BY-4.0
+keywords:
+  - executare silită
+  - executor judecătoresc
+  - Codul de procedură civilă
+  - perimare
+  - onorariu
+language: ron
